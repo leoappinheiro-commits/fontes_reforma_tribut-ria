@@ -1,0 +1,23 @@
+{
+  "_leia": "Ajuste à vontade: o robô de indexação (workflow 'Indexação no Bing') lê este arquivo todo dia. Mudar aqui NÃO republica o site.",
+  "prefixos_prioritarios": [
+    "lc227/",
+    "res-cgibs-13/",
+    "nota-tecnica/"
+  ],
+  "paginas_prioritarias": [
+    "",
+    "index.html",
+    "lc214/index.html",
+    "lc214/art-138.html",
+    "lc214/anexo-ix.html",
+    "lc227/index.html",
+    "decreto12955/index.html",
+    "res-cgibs-6/index.html",
+    "res-cgibs-13/index.html",
+    "nota-tecnica/index.html"
+  ],
+  "reenviar_apos_dias": 7,
+  "checagens_por_dia": 400,
+  "indexnow_apos_dias": 7
+}

@@ -3,6 +3,11 @@ name: Publicar fontes da reforma
 on:
   push:
     branches: [main]
+    paths-ignore:            # o robô de indexação não republica o site
+      - indexacao/**
+      - scripts/indexacao_bing.py
+      - .github/workflows/indexacao.yml
+      - .gitignore
   workflow_dispatch:
   schedule:
     - cron: "0 10 * * 1"   # toda segunda, 07h de Brasília: rebaixa as normas
