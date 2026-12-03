@@ -1,8 +1,8 @@
-# Indexação no Bing: 2026-12-02
+# Indexação no Bing: 2026-12-03
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 100
 
-**34 de 2083 páginas já rastreadas pelo Bing** (571 já checadas pelo robô).
+**47 de 2083 páginas já rastreadas pelo Bing** (742 já checadas pelo robô).
 Hoje: 100 reenviadas pela API, 0 reforçadas por IndexNow.
 
 ## Por norma
@@ -11,13 +11,13 @@ Hoje: 100 reenviadas pela API, 0 reforçadas por IndexNow.
 |---|---:|---:|---:|---:|
 | (raiz) | 1 | 1 | 1 | 100% |
 | decreto12955 | 635 | 1 | 0 | 0% |
-| lc214 | 599 | 345 | 22 | 3% |
-| lc227 | 210 | 210 | 11 | 5% |
+| lc214 | 599 | 516 | 36 | 6% |
+| lc227 | 210 | 210 | 10 | 4% |
 | nota-tecnica | 9 | 9 | 0 | 0% |
 | res-cgibs-13 | 4 | 4 | 0 | 0% |
 | res-cgibs-6 | 625 | 1 | 0 | 0% |
 
-## Prioritárias ainda não rastreadas (215 de 229)
+## Prioritárias ainda não rastreadas (216 de 229)
 
 - lc214/anexo-ix.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-1.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
@@ -99,107 +99,107 @@ Hoje: 100 reenviadas pela API, 0 reforçadas por IndexNow.
 - lc227/art-79.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-83.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-84.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- … e mais 135
+- … e mais 136
 
 ## Reenviadas hoje pela API
 
-- lc227/art-14.html
-- lc227/art-15.html
-- lc227/art-16.html
-- lc227/art-104.html
-- lc227/art-105.html
-- lc227/art-106.html
-- lc227/art-107.html
-- lc227/art-108.html
-- lc227/art-109.html
-- lc227/art-110.html
-- lc227/art-111.html
-- lc227/art-112.html
-- lc227/art-113.html
-- lc227/art-113-parte-2.html
-- lc227/art-114.html
-- lc227/art-115.html
-- lc227/art-116.html
-- lc227/art-117.html
-- lc227/art-118.html
-- lc227/art-119.html
-- lc227/art-120.html
-- lc227/art-121.html
-- lc227/art-122.html
-- lc227/art-123.html
-- lc227/art-124.html
-- lc227/art-125.html
-- lc227/art-126.html
-- lc227/art-127.html
-- lc227/art-128.html
-- lc227/art-129.html
-- lc227/art-130.html
-- lc227/art-131.html
-- lc227/art-132.html
-- lc227/art-133.html
-- lc227/art-134.html
-- lc227/art-135.html
-- lc227/art-136.html
-- lc227/art-137.html
-- lc227/art-138.html
-- lc227/art-139.html
-- lc227/art-140.html
-- lc227/art-141.html
-- lc227/art-142.html
-- lc227/art-143.html
-- lc227/art-144.html
-- lc227/art-145.html
-- lc227/art-146.html
-- lc227/art-147.html
-- lc227/art-148.html
-- lc227/art-149.html
-- lc227/art-150.html
-- lc227/art-151.html
-- lc227/art-152.html
-- lc227/art-153.html
-- lc227/art-154.html
-- lc227/art-155.html
-- lc227/art-156.html
-- lc227/art-157.html
-- lc227/art-158.html
-- lc227/art-159.html
-- lc227/art-160.html
-- lc227/art-161.html
-- lc227/art-162.html
-- lc227/art-163.html
-- lc227/art-164.html
-- lc227/art-165.html
-- lc227/art-166.html
-- lc227/art-167.html
-- lc227/art-168.html
-- lc227/art-169.html
-- lc227/art-171.html
-- lc227/art-172.html
-- lc227/art-173.html
-- lc227/art-174.html
-- lc227/art-174-parte-6.html
-- lc227/art-174-parte-7.html
-- lc227/art-323-g.html
-- lc227/art-323-h.html
-- lc227/art-323-i.html
-- lc227/art-323-j.html
-- lc227/art-323-k.html
-- lc227/art-323-l.html
-- lc227/art-323-m.html
-- lc227/art-341-a.html
-- lc227/art-341-b.html
-- lc227/art-341-c.html
-- lc227/art-341-d.html
-- lc227/art-341-e.html
-- lc227/art-341-f.html
-- lc227/art-341-g.html
-- lc227/art-341-h.html
-- lc227/art-341-h-parte-2.html
-- lc227/art-341-h-parte-3.html
-- lc227/art-471-a.html
-- lc227/art-471-b.html
-- lc227/art-471-c.html
-- lc227/art-471-d.html
-- lc227/art-471-e.html
-- lc227/art-471-f.html
-- lc227/art-471-f-parte-2.html
+- lc227/art-170.html
+- lc227/art-174-parte-2.html
+- lc227/art-174-parte-3.html
+- lc227/art-174-parte-4.html
+- lc227/art-174-parte-5.html
+- lc227/art-493-a.html
+- lc227/art-493-a-parte-2.html
+- lc227/anexo-xxi.html
+- lc227/index.html
+- decreto12955/index.html
+- res-cgibs-6/index.html
+- res-cgibs-13/preambulo.html
+- res-cgibs-13/art-1.html
+- res-cgibs-13/art-2.html
+- res-cgibs-13/index.html
+- nota-tecnica/parte-1.html
+- nota-tecnica/parte-2.html
+- nota-tecnica/parte-3.html
+- nota-tecnica/parte-4.html
+- nota-tecnica/parte-5.html
+- nota-tecnica/parte-6.html
+- nota-tecnica/parte-7.html
+- nota-tecnica/parte-8.html
+- nota-tecnica/index.html
+- lc214/art-1.html
+- lc214/art-7.html
+- lc214/art-9.html
+- lc214/art-10.html
+- lc214/art-11.html
+- lc214/art-12.html
+- lc214/art-13.html
+- lc214/art-14.html
+- lc214/art-15.html
+- lc214/art-16.html
+- lc214/art-17.html
+- lc214/art-18.html
+- lc214/art-19.html
+- lc214/art-20.html
+- lc214/art-21.html
+- lc214/art-22.html
+- lc214/art-23.html
+- lc214/art-24.html
+- lc214/art-25.html
+- lc214/art-26.html
+- lc214/art-27.html
+- lc214/art-28.html
+- lc214/art-29.html
+- lc214/art-30.html
+- lc214/art-31.html
+- lc214/art-32.html
+- lc214/art-33.html
+- lc214/art-34.html
+- lc214/art-35.html
+- lc214/art-36.html
+- lc214/art-37.html
+- lc214/art-38.html
+- lc214/art-39.html
+- lc214/art-40.html
+- lc214/art-41.html
+- lc214/art-42.html
+- lc214/art-43.html
+- lc214/art-44.html
+- lc214/art-45.html
+- lc214/art-46.html
+- lc214/art-47.html
+- lc214/art-48.html
+- lc214/art-49.html
+- lc214/art-50.html
+- lc214/art-51.html
+- lc214/art-52.html
+- lc214/art-53.html
+- lc214/art-54.html
+- lc214/art-55.html
+- lc214/art-56.html
+- lc214/art-57.html
+- lc214/art-58.html
+- lc214/art-59.html
+- lc214/art-60.html
+- lc214/art-61.html
+- lc214/art-62.html
+- lc214/art-63.html
+- lc214/art-64.html
+- lc214/art-65.html
+- lc214/art-66.html
+- lc214/art-67.html
+- lc214/art-68.html
+- lc214/art-69.html
+- lc214/art-70.html
+- lc214/art-71.html
+- lc214/art-72.html
+- lc214/art-73.html
+- lc214/art-74.html
+- lc214/art-75.html
+- lc214/art-76.html
+- lc214/art-77.html
+- lc214/art-78.html
+- lc214/art-79.html
+- lc214/art-80.html
+- lc214/art-81.html
+- lc214/art-81-a.html
