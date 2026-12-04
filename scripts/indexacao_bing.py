@@ -107,6 +107,11 @@ def norma(url: str) -> str:
     return rel.split("/")[0] if "/" in rel else "(raiz)"
 
 
+def eh_urgente(url: str, conf: dict) -> bool:
+    """Normas recém-publicadas: furam a fila e são reenviadas a cada `urgentes_reenviar_apos_dias`."""
+    return any(relativo(url).startswith(p) for p in conf.get("prefixos_urgentes", []))
+
+
 def eh_prioritaria(url: str, conf: dict) -> bool:
     rel = relativo(url)
     return rel in conf["paginas_prioritarias"] or any(rel.startswith(p) for p in conf["prefixos_prioritarios"])
@@ -181,10 +186,13 @@ def main() -> int:
             if e_.get("rastreada_em"):
                 return False
             ult = ler_iso(e_.get("enviada_api_em"))
+            if eh_urgente(u, conf):
+                lim_u = AGORA - timedelta(days=conf.get("urgentes_reenviar_apos_dias", 1))
+                return ult is None or ult < lim_u
             return ult is None or ult < limite_reenvio
 
         candidatas = sorted((u for u in urls if pendente(u)),
-                            key=lambda u: (u not in prioritarias, estado[u].get("enviada_api_em") or ""))
+                            key=lambda u: (not eh_urgente(u, conf), u not in prioritarias, estado[u].get("enviada_api_em") or ""))
         lote = candidatas[:cota]
         if lote:
             try:
@@ -200,9 +208,11 @@ def main() -> int:
     # 3) IndexNow: prioritárias ainda não rastreadas, no máximo 1 vez a cada N dias
     limite_in = AGORA - timedelta(days=conf["indexnow_apos_dias"])
     chave_in = json.loads((RAIZ / "fontes.json").read_text(encoding="utf-8"))["indexnow_key"]
+    def _lim_in(u):
+        return AGORA - timedelta(days=1) if eh_urgente(u, conf) else limite_in
     reforco = [u for u in prioritarias
                if not estado[u].get("rastreada_em")
-               and (ler_iso(estado[u].get("indexnow_em")) or datetime.min.replace(tzinfo=timezone.utc)) < limite_in]
+               and (ler_iso(estado[u].get("indexnow_em")) or datetime.min.replace(tzinfo=timezone.utc)) < _lim_in(u)]
     if reforco:
         try:
             r = requests.post("https://api.indexnow.org/indexnow", timeout=60, json={

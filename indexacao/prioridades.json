@@ -21,5 +21,10 @@
   ],
   "reenviar_apos_dias": 7,
   "checagens_por_dia": 400,
-  "indexnow_apos_dias": 7
+  "indexnow_apos_dias": 7,
+  "prefixos_urgentes": [
+    "res-cgibs-23/",
+    "decreto13194/"
+  ],
+  "urgentes_reenviar_apos_dias": 1
 }
