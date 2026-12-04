@@ -2,7 +2,7 @@
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 0
 
-**46 de 2125 páginas já rastreadas pelo Bing** (1226 já checadas pelo robô).
+**46 de 2125 páginas já rastreadas pelo Bing** (1368 já checadas pelo robô).
 Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 
 ## Por norma
@@ -10,7 +10,7 @@ Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 | Norma | Páginas | Checadas | Rastreadas | % |
 |---|---:|---:|---:|---:|
 | (raiz) | 1 | 1 | 0 | 0% |
-| decreto12955 | 648 | 373 | 7 | 1% |
+| decreto12955 | 648 | 515 | 7 | 1% |
 | decreto13194 | 16 | 16 | 0 | 0% |
 | lc214 | 599 | 599 | 39 | 6% |
 | lc227 | 210 | 210 | 0 | 0% |
