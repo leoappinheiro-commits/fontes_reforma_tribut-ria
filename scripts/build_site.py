@@ -444,6 +444,8 @@ def main() -> int:
         try:
             if fonte["tipo"] == "planalto_html":
                 unidades = segmentar(paragrafos_planalto(raw))
+            elif fonte["tipo"] == "planalto_blocos":
+                unidades = segmentar_blocos(paragrafos_planalto(raw))
             elif fonte["tipo"] == "pdf_artigos":
                 unidades = segmentar(paragrafos_pdf(raw))
             else:
@@ -452,6 +454,11 @@ def main() -> int:
             aviso(f"{fonte['id']}: erro ao processar ({ex})")
             continue
         unidades = dividir_grandes(unidades)
+        if fonte["id"] in ("decreto12955", "res-cgibs-6"):
+            marca = "13.194" if fonte["id"] == "decreto12955" else "Resolução CGIBS nº 23"
+            n = sum(1 for u in unidades for p in u["paras"] if marca in p)
+            nota(f"{fonte['id']}: alterações recentes",
+                 f"{n} parágrafos citam '{marca}' (0 = compilado ainda sem a alteração)")
         if not unidades:
             aviso(f"{fonte['id']}: nenhum conteúdo extraído")
             continue

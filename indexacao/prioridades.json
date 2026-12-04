@@ -3,7 +3,9 @@
   "prefixos_prioritarios": [
     "lc227/",
     "res-cgibs-13/",
-    "nota-tecnica/"
+    "nota-tecnica/",
+    "res-cgibs-23/",
+    "decreto13194/"
   ],
   "paginas_prioritarias": [
     "",

@@ -48,6 +48,22 @@
       "tipo": "pdf_blocos",
       "url": "https://www.legisweb.com.br/downloads/?id=6a71fb216860b5.04836133&raw=1",
       "arquivo_manual": "fontes_manuais/nota-tecnica.pdf"
+    },
+    {
+      "id": "res-cgibs-23",
+      "sigla": "Resolução CGIBS 23/2026",
+      "titulo": "Resolução CGIBS nº 23, de 2 de dezembro de 2026 (altera a Resolução CGIBS nº 6/2026, que regulamenta o IBS). Ato alterador: traz apenas os dispositivos modificados, marcados (NR)",
+      "tipo": "pdf_blocos",
+      "url": "",
+      "arquivo_manual": "fontes_manuais/res-cgibs-23.pdf"
+    },
+    {
+      "id": "decreto13194",
+      "sigla": "Decreto 13.194/2026",
+      "titulo": "Decreto nº 13.194, de 2026 (altera o Decreto nº 12.955/2026, Regulamento da CBS). Ato alterador: traz apenas os dispositivos modificados",
+      "tipo": "planalto_blocos",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
+      "arquivo_manual": "fontes_manuais/decreto13194.htm"
     }
   ]
 }
