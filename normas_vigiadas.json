@@ -1,0 +1,92 @@
+[
+ {
+  "id": "decreto13075",
+  "titulo": "Decreto 13.075/2026",
+  "data": "2026-07-21",
+  "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm",
+  "link_agregador": "https://www.legisweb.com.br/legislacao/?id=498400",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "decreto13133",
+  "titulo": "Decreto 13.133/2026",
+  "data": "2026-10-09",
+  "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-2",
+  "titulo": "Ato Conjunto RFB/CGIBS 2/2026",
+  "data": "2026-05-27",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-3",
+  "titulo": "Ato Conjunto RFB/CGIBS 3/2026",
+  "data": "2026-06-19",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-4",
+  "titulo": "Ato Conjunto RFB/CGIBS 4/2026",
+  "data": "2026-07-30",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-5",
+  "titulo": "Ato Conjunto RFB/CGIBS 5/2026",
+  "data": "2026-08-12",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-6",
+  "titulo": "Ato Conjunto RFB/CGIBS 6/2026",
+  "data": "2026-08-28",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-7",
+  "titulo": "Ato Conjunto RFB/CGIBS 7/2026",
+  "data": "2026-11-11",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-8",
+  "titulo": "Ato Conjunto RFB/CGIBS 8/2026",
+  "data": "2026-11-13",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-9",
+  "titulo": "Ato Conjunto RFB/CGIBS 9/2026",
+  "data": "2026-12-01",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-07"
+ }
+]
