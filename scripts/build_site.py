@@ -315,6 +315,10 @@ def mapear_alteracoes(alterador: dict, raw: bytes) -> dict[str, dict]:
     corpo = texto[:fim.start()] if fim else texto
     revogacoes = texto[fim.start():].split("\n")[1:] if fim else []
 
+    # os artigos do próprio ato alterador (ex.: o seu art. 1º) não contam: só o que vem entre aspas
+    abre = re.search(r"passa[m]?\s+a\s+vigorar[^:]*:", corpo)
+    if abre:
+        corpo = corpo[abre.end():]
     marcas = list(RE_CITADO.finditer(corpo))
     mapa: dict[str, dict] = {}
     for i, m in enumerate(marcas):
