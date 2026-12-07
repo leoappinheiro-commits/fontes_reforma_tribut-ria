@@ -166,6 +166,7 @@ def main() -> int:
                         key=lambda u: estado[u].get("checado_em") or "")
         fila = prioritarias + outras[: max(0, conf["checagens_por_dia"] - len(prioritarias))]
         falhas_seguidas = 0
+        recusas: list[str] = []
         for i, u in enumerate(fila):
             try:
                 info = bing("GetUrlInfo", {"siteUrl": SITE_BING, "url": u}) or {}
@@ -173,7 +174,8 @@ def main() -> int:
             except ErroBing as e:
                 msg = str(e)
                 if "HTTP 400" in msg:
-                    info = {}  # chave já validada: 400 aqui = o Bing não conhece a URL
+                    info = {}  # URL desconhecida OU recusa momentânea: não apaga o que já se sabe
+                    recusas.append(msg)
                 else:
                     falhas_seguidas += 1
                     if falhas_seguidas >= 5:
@@ -183,11 +185,16 @@ def main() -> int:
                     continue
             e_ = estado[u]
             e_["checado_em"] = iso(AGORA)
-            e_["rastreada_em"] = iso(data_bing(info.get("LastCrawledDate")))
-            e_["descoberta_em"] = iso(data_bing(info.get("DiscoveryDate")))
-            e_["http"] = info.get("HttpStatus")
-            e_["links_entrada"] = info.get("AnchorCount")
+            # uma data de rastreio nunca "desacontece": resposta vazia ou com erro mantém a anterior
+            for campo, valor in (("rastreada_em", iso(data_bing(info.get("LastCrawledDate")))),
+                                 ("descoberta_em", iso(data_bing(info.get("DiscoveryDate")))),
+                                 ("http", info.get("HttpStatus")),
+                                 ("links_entrada", info.get("AnchorCount"))):
+                e_[campo] = valor if valor is not None else e_.get(campo)
             time.sleep(0.25)
+
+        if recusas:
+            print(f"{len(recusas)} consultas recusadas pelo Bing; exemplo: {recusas[0][:160]}")
 
         # 2) reenvio pela cota diária
         limite_reenvio = AGORA - timedelta(days=conf["reenviar_apos_dias"])
