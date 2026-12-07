@@ -173,6 +173,10 @@ def main() -> int:
                 falhas_seguidas = 0
             except ErroBing as e:
                 msg = str(e)
+                if "Throttle" in msg:  # o Bing limitou as consultas: para, tenta na próxima rodada
+                    avisos.append(f"Bing limitou as consultas após {i} URLs (ThrottleHost); o placar pode estar atrasado.")
+                    anotar("warning", avisos[-1])
+                    break
                 if "HTTP 400" in msg:
                     info = {}  # URL desconhecida OU recusa momentânea: não apaga o que já se sabe
                     recusas.append(msg)
