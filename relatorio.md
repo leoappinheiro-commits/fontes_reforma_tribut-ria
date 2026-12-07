@@ -7,6 +7,10 @@ Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 181 já lidas pelo Bing na redação atual.**
 
+## Avisos
+
+- Bing limitou as consultas após 0 URLs (ThrottleHost); o placar pode estar atrasado.
+
 ## Por norma
 
 | Norma | Páginas | Checadas | Rastreadas | % |
