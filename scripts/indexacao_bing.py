@@ -109,7 +109,18 @@ def norma(url: str) -> str:
 
 def eh_urgente(url: str, conf: dict) -> bool:
     """Normas recém-publicadas: furam a fila e são reenviadas a cada `urgentes_reenviar_apos_dias`."""
-    return any(relativo(url).startswith(p) for p in conf.get("prefixos_urgentes", []))
+    rel = relativo(url)
+    return (rel in conf.get("paginas_alteradas", {}).get("paginas", [])
+            or any(rel.startswith(p) for p in conf.get("prefixos_urgentes", [])))
+
+
+def precisa_leitura(url: str, e_: dict, conf: dict) -> bool:
+    """O Bing nunca rastreou a página, ou só rastreou a redação anterior à alteração."""
+    lida = e_.get("rastreada_em")
+    if not lida:
+        return True
+    alt = conf.get("paginas_alteradas", {})
+    return relativo(url) in alt.get("paginas", []) and lida < alt["desde"]
 
 
 def eh_prioritaria(url: str, conf: dict) -> bool:
@@ -132,7 +143,7 @@ def main() -> int:
     for u in [u for u in estado if u not in set(urls)]:
         estado[u]["fora_do_sitemap"] = True
 
-    prioritarias = [u for u in urls if eh_prioritaria(u, conf)]
+    prioritarias = [u for u in urls if eh_prioritaria(u, conf) or eh_urgente(u, conf)]
     enviadas_api: list[str] = []
     enviadas_indexnow: list[str] = []
     cota = None
@@ -183,7 +194,7 @@ def main() -> int:
 
         def pendente(u: str) -> bool:
             e_ = estado[u]
-            if e_.get("rastreada_em"):
+            if not precisa_leitura(u, e_, conf):
                 return False
             ult = ler_iso(e_.get("enviada_api_em"))
             if eh_urgente(u, conf):
@@ -211,7 +222,7 @@ def main() -> int:
     def _lim_in(u):
         return AGORA - timedelta(days=1) if eh_urgente(u, conf) else limite_in
     reforco = [u for u in prioritarias
-               if not estado[u].get("rastreada_em")
+               if precisa_leitura(u, estado[u], conf)
                and (ler_iso(estado[u].get("indexnow_em")) or datetime.min.replace(tzinfo=timezone.utc)) < _lim_in(u)]
     if reforco:
         try:
@@ -227,7 +238,18 @@ def main() -> int:
         except requests.RequestException as e:
             avisos.append(f"IndexNow: {type(e).__name__}")
 
-    # 4) relatório
+    # 4) página alterada que o Bing releu: tira de anunciadas.json para o e-mail avisar de novo
+    alt = conf.get("paginas_alteradas", {})
+    relidas = [u for u in urls if relativo(u) in alt.get("paginas", [])
+               and not precisa_leitura(u, estado[u], conf) and estado[u].get("relida_apos") != alt["desde"]]
+    arq_anun = ESTADO_DIR / "anunciadas.json"
+    if relidas and arq_anun.exists():
+        anun = set(json.loads(arq_anun.read_text(encoding="utf-8"))) - set(relidas)
+        arq_anun.write_text(json.dumps(sorted(anun), ensure_ascii=False, indent=1), encoding="utf-8")
+    for u in relidas:
+        estado[u]["relida_apos"] = alt["desde"]
+
+    # 5) relatório
     arq_estado.write_text(json.dumps(estado, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
     por_norma: dict[str, list[int]] = {}
     for u in urls:
@@ -236,7 +258,9 @@ def main() -> int:
         t[1] += bool(estado[u].get("checado_em"))
         t[2] += bool(estado[u].get("rastreada_em"))
     tot = [sum(v[i] for v in por_norma.values()) for i in range(3)]
-    pend_prio = [u for u in prioritarias if not estado[u].get("rastreada_em")]
+    pend_prio = [u for u in prioritarias if precisa_leitura(u, estado[u], conf)]
+    urgentes = [u for u in urls if eh_urgente(u, conf)]
+    urg_ok = [u for u in urgentes if not precisa_leitura(u, estado[u], conf)]
 
     linhas = [
         f"# Indexação no Bing: {HOJE}",
@@ -247,6 +271,9 @@ def main() -> int:
         f"Hoje: {len(enviadas_api)} reenviadas pela API, {len(enviadas_indexnow)} reforçadas por IndexNow.",
         "",
     ]
+    if urgentes:
+        linhas += [f"**URGENTES (normas novas e artigos alterados): {len(urg_ok)} de {len(urgentes)} "
+                   "já lidas pelo Bing na redação atual.**", ""]
     if avisos:
         linhas += ["## Avisos", ""] + [f"- {a}" for a in avisos] + [""]
     linhas += ["## Por norma", "", "| Norma | Páginas | Checadas | Rastreadas | % |", "|---|---:|---:|---:|---:|"]
