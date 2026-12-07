@@ -2,8 +2,8 @@
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 0
 
-**71 de 2125 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
-Hoje: 0 reenviadas pela API, 71 reforçadas por IndexNow.
+**135 de 2125 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
+Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 181 já lidas pelo Bing na redação atual.**
 
@@ -11,25 +11,20 @@ Hoje: 0 reenviadas pela API, 71 reforçadas por IndexNow.
 
 | Norma | Páginas | Checadas | Rastreadas | % |
 |---|---:|---:|---:|---:|
-| (raiz) | 1 | 1 | 0 | 0% |
+| (raiz) | 1 | 1 | 1 | 100% |
 | decreto12955 | 648 | 648 | 18 | 2% |
 | decreto13194 | 16 | 16 | 0 | 0% |
-| lc214 | 599 | 599 | 39 | 6% |
-| lc227 | 210 | 210 | 0 | 0% |
-| nota-tecnica | 9 | 9 | 0 | 0% |
+| lc214 | 599 | 599 | 41 | 6% |
+| lc227 | 210 | 210 | 54 | 25% |
+| nota-tecnica | 9 | 9 | 4 | 44% |
 | res-cgibs-13 | 4 | 4 | 0 | 0% |
 | res-cgibs-23 | 13 | 13 | 0 | 0% |
-| res-cgibs-6 | 625 | 359 | 14 | 2% |
+| res-cgibs-6 | 625 | 359 | 17 | 2% |
 
-## Prioritárias ainda não rastreadas (410 de 410)
+## Prioritárias ainda não rastreadas (349 de 410)
 
-- index.html: envios API 0, último nunca, descoberta não
-- lc214/art-138.html: envios API 0, último nunca, descoberta não
 - lc214/anexo-ix.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc214/index.html: envios API 1, último 2026-12-05T18:17:07Z, descoberta não
-- lc227/preambulo.html: envios API 0, último nunca, descoberta não
 - lc227/art-1.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-2.html: envios API 0, último nunca, descoberta não
 - lc227/art-3.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-4.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-5.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
@@ -41,9 +36,6 @@ Hoje: 0 reenviadas pela API, 71 reforçadas por IndexNow.
 - lc227/art-11.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-12.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-13.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-14.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
-- lc227/art-15.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
-- lc227/art-16.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
 - lc227/art-17.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-18.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-19.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
@@ -65,25 +57,14 @@ Hoje: 0 reenviadas pela API, 71 reforçadas por IndexNow.
 - lc227/art-35.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-36.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-37.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-38.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-39.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-40.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-41.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-42.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-43.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-44.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-45.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-46.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-47.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-48.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-49.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-50.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-51.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-52.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-53.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-54.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-55.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-56.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-57.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-58.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-59.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
@@ -99,8 +80,27 @@ Hoje: 0 reenviadas pela API, 71 reforçadas por IndexNow.
 - lc227/art-69.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-70.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-71.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-72.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-73.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-74.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-75.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- … e mais 330
+- lc227/art-76.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-77.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-79.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-83.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-84.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-85.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-91.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-92.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-93.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-97.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-98.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-99.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-100.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-101.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-102.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-103.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-104.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- lc227/art-105.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- lc227/art-106.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- lc227/art-107.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- lc227/art-108.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- … e mais 269
