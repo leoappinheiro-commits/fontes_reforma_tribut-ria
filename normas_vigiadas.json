@@ -6,7 +6,9 @@
   "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13075.htm",
   "link_agregador": "https://www.legisweb.com.br/legislacao/?id=498400",
   "confirmada": true,
-  "avisada_em": "2026-12-07"
+  "avisada_em": "2026-12-07",
+  "ignorar": true,
+  "motivo": "Alteração já incorporada ao texto compilado do Decreto 12.955 (Planalto), que está no site."
  },
  {
   "id": "decreto13133",
@@ -15,7 +17,9 @@
   "link_oficial": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13133.htm",
   "link_agregador": "",
   "confirmada": true,
-  "avisada_em": "2026-12-07"
+  "avisada_em": "2026-12-07",
+  "ignorar": true,
+  "motivo": "Alteração já incorporada ao texto compilado do Decreto 12.955 (Planalto), que está no site."
  },
  {
   "id": "ato-conjunto-2",
