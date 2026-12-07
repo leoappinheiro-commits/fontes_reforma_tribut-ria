@@ -4943,11 +4943,11 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/index.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-10-02T07:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-26T10:25:17Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc214/anexo-i.html": {
   "checado_em": "2026-12-04T14:22:11Z",
@@ -5495,11 +5495,11 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc214/art-138.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-10-31T07:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-31T04:46:52Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc214/art-139.html": {
   "checado_em": "2026-11-30T13:37:46Z",
@@ -9829,10 +9829,10 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-12-05T18:17:07Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-17T11:16:21Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc214/preambulo.html": {
   "checado_em": "2026-11-30T13:37:46Z",
@@ -9993,13 +9993,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-111.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-27T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-27T06:24:57Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-112.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10013,33 +10013,33 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-113-parte-2.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-26T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-26T22:36:51Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-113.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-15T20:18:25Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-114.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-11-03T08:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-03T07:54:52Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-115.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10313,13 +10313,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-14.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-18T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-18T14:08:40Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-140.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10423,13 +10423,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-15.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-21T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-27T14:33:37Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-150.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10536,10 +10536,10 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-09T08:33:38Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-160.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10583,23 +10583,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-164.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-29T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-29T16:17:32Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-165.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-12-01T08:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-01T01:30:06Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-166.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10656,10 +10656,10 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-16T15:51:13Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-171.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10696,40 +10696,40 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-16T13:20:47Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-174-parte-3.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-22T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-29T04:23:45Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-174-parte-4.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-26T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-26T04:22:00Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-174-parte-5.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-17T07:20:56Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-174-parte-6.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10783,11 +10783,11 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-2.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-10-21T07:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-27T17:40:53Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-20.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -10931,43 +10931,43 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-323-g.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-12-05T08:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-05T07:05:17Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-323-h.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-26T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-03T13:37:26Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-323-i.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-08T23:20:43Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-323-j.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-19T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-19T07:38:37Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-323-k.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11021,13 +11021,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-a.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-27T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-27T17:33:59Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-b.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11064,10 +11064,10 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-17T02:47:00Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-f.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11081,23 +11081,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-g.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-22T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-22T16:51:51Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-h-parte-2.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-12-05T08:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-05T04:40:37Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-h-parte-3.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11111,13 +11111,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-341-h.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-22T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-27T22:52:43Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-35.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11151,13 +11151,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-38.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-22T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-22T15:27:33Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-39.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11181,33 +11181,33 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-40.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-11-28T08:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-28T18:05:44Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-41.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-30T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-30T09:07:57Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-42.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-26T01:12:00Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-43.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11261,23 +11261,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-a.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-15T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-15T19:00:17Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-b.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-17T23:36:26Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-c.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11291,23 +11291,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-d.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-12-01T08:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-01T13:36:28Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-e.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-12-02T07:07:08Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-17T11:20:20Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-471-f-parte-2.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11331,23 +11331,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-48.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-17T02:39:09Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-49.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-19T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-29T15:06:36Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-493-a-parte-2.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11381,23 +11381,23 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-50.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-19T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-25T13:27:45Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-51.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-12-06T08:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-06T04:04:47Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-52.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11421,33 +11421,33 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-54.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-11-27T08:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-27T04:48:16Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-55.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-29T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-12-06T09:04:37Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-56.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-22T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-22T05:53:12Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-57.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11624,20 +11624,20 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-18T20:12:25Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-73.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-23T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-23T13:32:19Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-74.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11681,13 +11681,13 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-78.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-21T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-21T15:21:33Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-79.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11711,33 +11711,33 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-80.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-19T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-19T19:32:46Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-81.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-12T19:48:18Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-82.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-26T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-26T05:02:53Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-83.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11771,43 +11771,43 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-86.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-31T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-31T12:23:29Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-87.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-11T13:27:25Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-88.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-05T14:21:12Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-89.html": {
   "checado_em": "2026-12-07T13:37:44Z",
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-10T09:49:39Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-9.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11824,10 +11824,10 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-16T11:54:30Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-91.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11864,30 +11864,30 @@
   "descoberta_em": null,
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-20T12:11:46Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-95.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-23T07:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-23T13:47:23Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-96.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-11-26T08:00:00Z",
   "enviada_api_em": "2026-11-30T13:37:46Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-26T13:07:10Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/art-97.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11931,21 +11931,21 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/lc227/preambulo.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-10-30T07:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:33:49Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-10-30T20:08:41Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/nota-tecnica/index.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-09-29T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-23T04:12:18Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/nota-tecnica/parte-1.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -11999,33 +11999,33 @@
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/nota-tecnica/parte-6.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-03T01:14:58Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/nota-tecnica/parte-7.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-17T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-25T15:27:20Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/nota-tecnica/parte-8.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
+  "descoberta_em": "2026-10-18T07:00:00Z",
   "enviada_api_em": "2026-12-03T11:52:15Z",
   "envios_api": 1,
-  "http": null,
+  "http": 0,
   "indexnow_em": "2026-12-07T13:28:24Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-30T00:28:24Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-13/art-1.html": {
   "checado_em": "2026-12-07T13:37:44Z",
@@ -14281,11 +14281,11 @@
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-409.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-41.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-11-22T08:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:37:44Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-22T14:04:00Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-410.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-411.html": {},
@@ -14364,11 +14364,11 @@
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-449.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-45.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-10-20T07:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:37:44Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-26T10:59:26Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-450.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-451.html": {},
@@ -14399,11 +14399,11 @@
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-469.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-47.html": {
   "checado_em": "2026-12-07T13:37:44Z",
-  "descoberta_em": null,
-  "http": null,
+  "descoberta_em": "2026-11-15T08:00:00Z",
+  "http": 0,
   "indexnow_em": "2026-12-07T13:37:44Z",
-  "links_entrada": null,
-  "rastreada_em": null
+  "links_entrada": 0,
+  "rastreada_em": "2026-11-15T12:19:21Z"
  },
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-470.html": {},
  "https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/res-cgibs-6/art-471.html": {},
