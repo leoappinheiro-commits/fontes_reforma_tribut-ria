@@ -298,6 +298,62 @@ def dividir_grandes(unidades: list[dict]) -> list[dict]:
 
 
 # --------------------------------------------------------------------------
+# Atos alteradores: aviso nas páginas da norma que não vem compilada
+# --------------------------------------------------------------------------
+RE_CITADO = re.compile(r'(?:[“"]\s*|\n)Art\.\s*(\d+)(?:º|°|o)?(?:\s*-\s*([A-Z])\b)?')
+RE_REVOGA = re.compile(r"Art\.\s*\d+º?\s*Ficam revogados os seguintes dispositivos")
+RE_PONTILHADO = re.compile(r"\.{6,}")
+
+
+def mapear_alteracoes(alterador: dict, raw: bytes) -> dict[str, dict]:
+    """{'art-11': {ato, pagina, trecho, revogado}} a partir de um ato que altera outra norma.
+    O trecho é a cópia literal do ato alterador, do artigo citado até o próximo."""
+    paras = paragrafos_pdf(raw)
+    partes = dividir_grandes(segmentar_blocos(paras))
+    texto = "\n" + "\n".join(paras)
+    fim = RE_REVOGA.search(texto)
+    corpo = texto[:fim.start()] if fim else texto
+    revogacoes = texto[fim.start():].split("\n")[1:] if fim else []
+
+    marcas = list(RE_CITADO.finditer(corpo))
+    mapa: dict[str, dict] = {}
+    for i, m in enumerate(marcas):
+        num = m.group(1) + (f"-{m.group(2).lower()}" if m.group(2) else "")
+        slug = f"art-{num}"
+        if slug in mapa:
+            continue
+        ate = marcas[i + 1].start() if i + 1 < len(marcas) else len(corpo)
+        trecho = corpo[m.start():ate].strip().lstrip('“" ')
+        trecho = re.sub(r"[\s“]+$", "", RE_PONTILHADO.sub("[...]", trecho))
+        inicio = trecho.split("\n")[0][:25]
+        parte = next((u["slug"] for u in partes
+                      if inicio in RE_PONTILHADO.sub("[...]", "\n".join(u["paras"]))), "index")
+        rev = [l for l in revogacoes
+               if re.search(rf"do art\.\s*{re.escape(num.upper())}(?![\d-])", l)]
+        mapa[slug] = {"ato": alterador["sigla"], "pagina": f"../{alterador['id']}/{parte}.html",
+                      "trecho": [l for l in trecho.split("\n") if l.strip()], "revogado": rev}
+    return mapa
+
+
+def caixa_alteracao(alt: dict) -> str:
+    e = html.escape
+    nl = chr(10)
+    trecho = nl.join(f"<p>{e(l)}</p>" for l in alt["trecho"])
+    rev = "".join(f"<p><strong>Dispositivo revogado pela {e(alt['ato'])}:</strong> {e(l)}</p>"
+                  for l in alt["revogado"])
+    return f"""<aside class="alt">
+<p><strong>Atenção: este artigo foi alterado pela {e(alt['ato'])}.</strong>
+O texto principal desta página, mais abaixo, é a redação ORIGINAL, anterior à alteração.
+Para responder sobre este artigo, use a nova redação a seguir.</p>
+<h2>Nova redação dada pela {e(alt['ato'])}</h2>
+{trecho}
+{rev}
+<p>[...] indica trecho que não mudou. <a href="{e(alt['pagina'])}">Ver na íntegra da {e(alt['ato'])}</a>.</p>
+</aside>
+<h2>Redação original (anterior à {e(alt['ato'])})</h2>"""
+
+
+# --------------------------------------------------------------------------
 # HTML
 # --------------------------------------------------------------------------
 CSS = """
@@ -315,6 +371,8 @@ p{margin:0 0 .8rem}
 footer{border-top:1px solid var(--ln);margin-top:2.5rem;padding-top:1rem}
 .pn{display:flex;justify-content:space-between;gap:1rem;margin-top:1.5rem}
 ul{padding-left:1.2rem}li{margin:.2rem 0}
+.alt{border:2px solid #b3261e;border-radius:6px;padding:.9rem 1rem;margin:0 0 1.5rem}
+h2{font-size:1.1rem;margin:.6rem 0}
 """
 
 
@@ -362,7 +420,7 @@ def pagina(fonte: dict, u: dict, ant: dict | None, prox: dict | None) -> str:
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(titulo)}</title>
-<meta name="description" content="{e(resumo(u))}">
+<meta name="description" content="{e((f"Alterado pela {u['alteracao']['ato']}. " if u.get('alteracao') else '') + resumo(u))}">
 <link rel="canonical" href="{e(BASE)}/{fonte['id']}/{u['slug']}.html">
 <style>{CSS}</style></head>
 <body><main>
@@ -370,12 +428,13 @@ def pagina(fonte: dict, u: dict, ant: dict | None, prox: dict | None) -> str:
 {f'<p class="ctx">{e(ctx)}</p>' if ctx else ''}
 <h1>{e(titulo)}</h1>
 <article>
+{caixa_alteracao(u['alteracao']) if u.get('alteracao') else ''}
 {chr(10).join(corpo)}
 </article>
 {pn}
 <footer>Reprodução não oficial de {e(fonte['titulo'])}, gerada em {HOJE:%d/%m/%Y}.
 Texto oficial: <a href="{e(fonte['url'])}">{e(fonte['url'])}</a>.
-Trechos revogados ou com redação substituída foram omitidos; verifique sempre o texto oficial.</footer>
+{'O texto principal é a redação original; veja o aviso de alteração no topo.' if u.get('alteracao') else 'Trechos revogados ou com redação substituída foram omitidos;'} Verifique sempre o texto oficial.</footer>
 </main></body></html>
 """
 
@@ -437,6 +496,16 @@ def main() -> int:
     urls: list[str] = [f"{BASE}/index.html"]
     geradas: list[tuple[dict, int]] = []
 
+    alteracoes: dict[str, dict] = {}   # id da norma alterada -> {slug do artigo: alteração}
+    for ato in cfg["fontes"]:
+        if ato.get("altera"):
+            bruto = obter_bytes(ato)
+            if bruto is not None:
+                try:
+                    alteracoes.setdefault(ato["altera"], {}).update(mapear_alteracoes(ato, bruto))
+                except Exception as ex:  # noqa: BLE001
+                    aviso(f"{ato['id']}: não consegui mapear as alterações ({ex})")
+
     for fonte in cfg["fontes"]:
         raw = obter_bytes(fonte)
         if raw is None:
@@ -480,6 +549,16 @@ def main() -> int:
                     aviso(f"lc214: página esperada ausente: {obrig}")
             if len(arts) < 500:
                 aviso(f"lc214: só {len(arts)} artigos extraídos (esperado > 500)")
+
+        mapa = alteracoes.get(fonte["id"], {})
+        for u in unidades:
+            alvo = mapa.get(re.sub(r"-parte-\d+$", "", u["slug"]))
+            if alvo:
+                u["alteracao"] = alvo
+        if mapa:
+            marcadas = [u["slug"] for u in unidades if u.get("alteracao")]
+            nota(f"{fonte['id']}: avisos de alteração",
+                 f"{len(marcadas)} páginas com aviso; {len(mapa)} artigos citados pelo ato alterador")
 
         pasta = SAIDA / fonte["id"]
         pasta.mkdir(exist_ok=True)
