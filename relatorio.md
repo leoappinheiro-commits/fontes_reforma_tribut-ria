@@ -1,9 +1,9 @@
 # Indexação no Bing: 2026-12-07
 
-Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 100
+Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 0
 
-**93 de 2125 páginas já rastreadas pelo Bing** (1713 já checadas pelo robô).
-Hoje: 100 reenviadas pela API, 110 reforçadas por IndexNow.
+**85 de 2125 páginas já rastreadas pelo Bing** (1774 já checadas pelo robô).
+Hoje: 0 reenviadas pela API, 218 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 110 já lidas pelo Bing na redação atual.**
 
@@ -15,13 +15,13 @@ Hoje: 100 reenviadas pela API, 110 reforçadas por IndexNow.
 | decreto12955 | 648 | 648 | 18 | 2% |
 | decreto13194 | 16 | 16 | 0 | 0% |
 | lc214 | 599 | 599 | 40 | 6% |
-| lc227 | 210 | 210 | 14 | 6% |
-| nota-tecnica | 9 | 9 | 3 | 33% |
+| lc227 | 210 | 210 | 9 | 4% |
+| nota-tecnica | 9 | 9 | 0 | 0% |
 | res-cgibs-13 | 4 | 4 | 0 | 0% |
 | res-cgibs-23 | 13 | 13 | 0 | 0% |
-| res-cgibs-6 | 625 | 213 | 17 | 2% |
+| res-cgibs-6 | 625 | 274 | 17 | 2% |
 
-## Prioritárias ainda não rastreadas (320 de 339)
+## Prioritárias ainda não rastreadas (328 de 339)
 
 - lc214/anexo-ix.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc214/index.html: envios API 1, último 2026-12-05T18:17:07Z, descoberta não
@@ -71,15 +71,8 @@ Hoje: 100 reenviadas pela API, 110 reforçadas por IndexNow.
 - lc227/art-45.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-46.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-47.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-48.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-49.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-50.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-51.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-52.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-53.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-54.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-55.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- lc227/art-56.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-57.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-58.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-59.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
@@ -103,107 +96,11 @@ Hoje: 100 reenviadas pela API, 110 reforçadas por IndexNow.
 - lc227/art-77.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-78.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
 - lc227/art-79.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
-- … e mais 240
-
-## Reenviadas hoje pela API
-
-- decreto12955/art-5.html
-- decreto12955/art-6.html
-- decreto12955/art-11.html
-- decreto12955/art-22.html
-- decreto12955/art-25.html
-- decreto12955/art-26.html
-- decreto12955/art-39.html
-- decreto12955/art-41.html
-- decreto12955/art-45.html
-- decreto12955/art-47.html
-- decreto12955/art-61-a.html
-- decreto12955/art-63.html
-- decreto12955/art-99.html
-- decreto12955/art-105.html
-- decreto12955/art-115.html
-- decreto12955/art-118.html
-- decreto12955/art-123.html
-- decreto12955/art-145-a.html
-- decreto12955/art-197.html
-- decreto12955/art-238.html
-- decreto12955/art-266.html
-- decreto12955/art-269.html
-- decreto12955/art-270.html
-- decreto12955/art-271.html
-- decreto12955/art-274.html
-- decreto12955/art-275.html
-- decreto12955/art-279.html
-- decreto12955/art-285.html
-- decreto12955/art-286.html
-- decreto12955/art-287.html
-- decreto12955/art-288.html
-- decreto12955/art-289.html
-- decreto12955/art-290.html
-- decreto12955/art-291.html
-- decreto12955/art-295.html
-- decreto12955/art-297.html
-- decreto12955/art-299.html
-- decreto12955/art-303.html
-- decreto12955/art-309.html
-- decreto12955/art-310.html
-- decreto12955/art-312.html
-- decreto12955/art-312-a.html
-- decreto12955/art-312-b.html
-- decreto12955/art-314.html
-- decreto12955/art-315.html
-- decreto12955/art-315-a.html
-- decreto12955/art-315-b.html
-- decreto12955/art-315-c.html
-- decreto12955/art-315-d.html
-- decreto12955/art-316.html
-- decreto12955/art-319.html
-- decreto12955/art-320.html
-- decreto12955/art-323.html
-- decreto12955/art-324.html
-- decreto12955/art-325.html
-- decreto12955/art-327-a.html
-- decreto12955/art-327-b.html
-- decreto12955/art-327-c.html
-- decreto12955/art-327-d.html
-- decreto12955/art-329.html
-- decreto12955/art-330.html
-- decreto12955/art-334.html
-- decreto12955/art-351.html
-- decreto12955/art-355.html
-- decreto12955/art-360.html
-- decreto12955/art-363.html
-- decreto12955/art-373.html
-- decreto12955/art-375.html
-- decreto12955/art-375-a.html
-- decreto12955/art-380.html
-- decreto12955/art-382.html
-- decreto12955/art-391.html
-- decreto12955/art-393.html
-- decreto12955/art-435.html
-- decreto12955/art-438.html
-- decreto12955/art-518.html
-- decreto12955/art-519.html
-- decreto12955/art-523.html
-- decreto12955/art-528.html
-- decreto12955/art-536.html
-- decreto12955/art-606.html
-- res-cgibs-23/parte-1.html
-- res-cgibs-23/parte-2.html
-- res-cgibs-23/parte-3.html
-- res-cgibs-23/parte-4.html
-- res-cgibs-23/parte-5.html
-- res-cgibs-23/parte-6.html
-- res-cgibs-23/parte-7.html
-- res-cgibs-23/parte-8.html
-- res-cgibs-23/parte-9.html
-- res-cgibs-23/parte-10.html
-- res-cgibs-23/parte-11.html
-- res-cgibs-23/parte-12.html
-- res-cgibs-23/index.html
-- decreto13194/parte-1.html
-- decreto13194/parte-2.html
-- decreto13194/parte-3.html
-- decreto13194/parte-4.html
-- decreto13194/parte-5.html
-- decreto13194/parte-6.html
+- lc227/art-80.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-81.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-82.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-83.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-84.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-85.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- lc227/art-86.html: envios API 1, último 2026-11-30T13:37:46Z, descoberta não
+- … e mais 248
