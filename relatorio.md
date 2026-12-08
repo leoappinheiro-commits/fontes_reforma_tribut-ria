@@ -1,15 +1,15 @@
-# Indexação no Bing: 2026-12-07
+# Indexação no Bing: 2026-12-08
 
-Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 0
+Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 100
 
 **135 de 2125 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
-Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
+Hoje: 100 reenviadas pela API, 181 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 181 já lidas pelo Bing na redação atual.**
 
 ## Avisos
 
-- Bing limitou as consultas após 0 URLs (ThrottleHost); o placar pode estar atrasado.
+- Bing limitou as consultas após 10 URLs (ThrottleHost); o placar pode estar atrasado.
 
 ## Por norma
 
@@ -108,3 +108,106 @@ Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 - lc227/art-107.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
 - lc227/art-108.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
 - … e mais 269
+
+## Reenviadas hoje pela API
+
+- res-cgibs-6/art-5.html
+- res-cgibs-6/art-6.html
+- res-cgibs-6/art-11.html
+- res-cgibs-6/art-22.html
+- res-cgibs-6/art-25.html
+- res-cgibs-6/art-26.html
+- res-cgibs-6/art-39.html
+- res-cgibs-6/art-41.html
+- res-cgibs-6/art-45.html
+- res-cgibs-6/art-47.html
+- res-cgibs-6/art-63.html
+- res-cgibs-6/art-99.html
+- res-cgibs-6/art-105.html
+- res-cgibs-6/art-115.html
+- res-cgibs-6/art-118.html
+- res-cgibs-6/art-123.html
+- res-cgibs-6/art-238.html
+- res-cgibs-6/art-269.html
+- res-cgibs-6/art-270.html
+- res-cgibs-6/art-271.html
+- res-cgibs-6/art-274.html
+- res-cgibs-6/art-275.html
+- res-cgibs-6/art-279.html
+- res-cgibs-6/art-285.html
+- res-cgibs-6/art-286.html
+- res-cgibs-6/art-287.html
+- res-cgibs-6/art-288.html
+- res-cgibs-6/art-289.html
+- res-cgibs-6/art-290.html
+- res-cgibs-6/art-291.html
+- res-cgibs-6/art-295.html
+- res-cgibs-6/art-297.html
+- res-cgibs-6/art-299.html
+- res-cgibs-6/art-303.html
+- res-cgibs-6/art-309.html
+- res-cgibs-6/art-310.html
+- res-cgibs-6/art-312.html
+- res-cgibs-6/art-314.html
+- res-cgibs-6/art-315.html
+- res-cgibs-6/art-316.html
+- res-cgibs-6/art-319.html
+- res-cgibs-6/art-320.html
+- res-cgibs-6/art-323.html
+- res-cgibs-6/art-324.html
+- res-cgibs-6/art-325.html
+- res-cgibs-6/art-329.html
+- res-cgibs-6/art-330.html
+- res-cgibs-6/art-334.html
+- res-cgibs-6/art-351.html
+- res-cgibs-6/art-355.html
+- res-cgibs-6/art-360.html
+- res-cgibs-6/art-363.html
+- res-cgibs-6/art-373.html
+- res-cgibs-6/art-375.html
+- res-cgibs-6/art-380.html
+- res-cgibs-6/art-382.html
+- res-cgibs-6/art-391.html
+- res-cgibs-6/art-393.html
+- res-cgibs-6/art-435.html
+- res-cgibs-6/art-438.html
+- res-cgibs-6/art-514.html
+- res-cgibs-6/art-515.html
+- res-cgibs-6/art-517.html
+- res-cgibs-6/art-518.html
+- res-cgibs-6/art-525.html
+- res-cgibs-6/art-526.html
+- res-cgibs-6/art-528.html
+- res-cgibs-6/art-529.html
+- res-cgibs-6/art-535.html
+- res-cgibs-6/art-555.html
+- res-cgibs-6/art-562.html
+- decreto13194/parte-7.html
+- decreto13194/parte-8.html
+- decreto13194/parte-9.html
+- decreto13194/parte-10.html
+- decreto13194/parte-11.html
+- decreto13194/parte-12.html
+- decreto13194/parte-13.html
+- decreto13194/parte-14.html
+- decreto13194/parte-15.html
+- decreto13194/index.html
+- decreto12955/art-5.html
+- decreto12955/art-6.html
+- decreto12955/art-11.html
+- decreto12955/art-22.html
+- decreto12955/art-25.html
+- decreto12955/art-26.html
+- decreto12955/art-39.html
+- decreto12955/art-41.html
+- decreto12955/art-45.html
+- decreto12955/art-47.html
+- decreto12955/art-61-a.html
+- decreto12955/art-63.html
+- decreto12955/art-99.html
+- decreto12955/art-105.html
+- decreto12955/art-115.html
+- decreto12955/art-118.html
+- decreto12955/art-123.html
+- decreto12955/art-145-a.html
+- decreto12955/art-197.html
