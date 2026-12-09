@@ -101,5 +101,14 @@
   "link_agregador": "https://lefosse.com/noticias/alerta/medida-provisoria-estabelece-aliquotas-e-regras-do-imposto-seletivo-para-2027/",
   "confirmada": true,
   "avisada_em": "2026-12-07"
+ },
+ {
+  "id": "ato-conjunto-10",
+  "titulo": "Ato Conjunto RFB/CGIBS 10/2026",
+  "data": "2026-12-04",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-09"
  }
 ]
