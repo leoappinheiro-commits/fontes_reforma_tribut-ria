@@ -1,4 +1,4 @@
-# Indexação no Bing: 2026-12-10
+# Indexação no Bing: 2026-12-11
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 100
 
@@ -9,7 +9,7 @@ Hoje: 100 reenviadas pela API, 181 reforçadas por IndexNow.
 
 ## Avisos
 
-- Bing limitou as consultas após 19 URLs (ThrottleHost); o placar pode estar atrasado.
+- Bing limitou as consultas após 10 URLs (ThrottleHost); o placar pode estar atrasado.
 
 ## Por norma
 
@@ -111,87 +111,87 @@ Hoje: 100 reenviadas pela API, 181 reforçadas por IndexNow.
 
 ## Reenviadas hoje pela API
 
-- decreto12955/art-238.html
-- decreto12955/art-266.html
-- decreto12955/art-269.html
-- decreto12955/art-270.html
-- decreto12955/art-271.html
-- decreto12955/art-274.html
-- decreto12955/art-275.html
-- decreto12955/art-279.html
-- decreto12955/art-285.html
-- decreto12955/art-286.html
-- decreto12955/art-287.html
-- decreto12955/art-288.html
-- decreto12955/art-289.html
-- decreto12955/art-290.html
-- decreto12955/art-291.html
-- decreto12955/art-295.html
-- decreto12955/art-297.html
-- decreto12955/art-299.html
-- decreto12955/art-303.html
-- decreto12955/art-309.html
-- decreto12955/art-310.html
-- decreto12955/art-312.html
-- decreto12955/art-312-a.html
-- decreto12955/art-312-b.html
-- decreto12955/art-314.html
-- decreto12955/art-315.html
-- decreto12955/art-315-a.html
-- decreto12955/art-315-b.html
-- decreto12955/art-315-c.html
-- decreto12955/art-315-d.html
-- decreto12955/art-316.html
-- decreto12955/art-319.html
-- decreto12955/art-320.html
-- decreto12955/art-323.html
-- decreto12955/art-324.html
-- decreto12955/art-325.html
-- decreto12955/art-327-a.html
-- decreto12955/art-327-b.html
-- decreto12955/art-327-c.html
-- decreto12955/art-327-d.html
-- decreto12955/art-329.html
-- decreto12955/art-330.html
-- decreto12955/art-334.html
-- decreto12955/art-351.html
-- decreto12955/art-355.html
-- decreto12955/art-360.html
-- decreto12955/art-363.html
-- decreto12955/art-373.html
-- decreto12955/art-375.html
-- decreto12955/art-375-a.html
-- decreto12955/art-380.html
-- decreto12955/art-382.html
-- decreto12955/art-391.html
-- decreto12955/art-393.html
-- decreto12955/art-435.html
-- decreto12955/art-438.html
-- decreto12955/art-518.html
-- decreto12955/art-519.html
-- decreto12955/art-523.html
-- decreto12955/art-528.html
-- decreto12955/art-536.html
-- decreto12955/art-606.html
-- res-cgibs-23/parte-1.html
-- res-cgibs-23/parte-2.html
-- res-cgibs-23/parte-3.html
-- res-cgibs-23/parte-4.html
-- res-cgibs-23/parte-5.html
-- res-cgibs-23/parte-6.html
-- res-cgibs-23/parte-7.html
-- res-cgibs-23/parte-8.html
-- res-cgibs-23/parte-9.html
-- res-cgibs-23/parte-10.html
-- res-cgibs-23/parte-11.html
-- res-cgibs-23/parte-12.html
-- res-cgibs-23/index.html
-- decreto13194/parte-1.html
-- decreto13194/parte-2.html
-- decreto13194/parte-3.html
-- decreto13194/parte-4.html
-- decreto13194/parte-5.html
-- decreto13194/parte-6.html
+- res-cgibs-6/art-5.html
+- res-cgibs-6/art-6.html
+- res-cgibs-6/art-11.html
+- res-cgibs-6/art-22.html
+- res-cgibs-6/art-25.html
+- res-cgibs-6/art-26.html
+- res-cgibs-6/art-39.html
+- res-cgibs-6/art-41.html
+- res-cgibs-6/art-45.html
+- res-cgibs-6/art-47.html
+- res-cgibs-6/art-63.html
+- res-cgibs-6/art-99.html
+- res-cgibs-6/art-105.html
+- res-cgibs-6/art-115.html
+- res-cgibs-6/art-118.html
+- res-cgibs-6/art-123.html
+- res-cgibs-6/art-238.html
+- res-cgibs-6/art-269.html
+- res-cgibs-6/art-270.html
+- res-cgibs-6/art-271.html
+- res-cgibs-6/art-274.html
+- res-cgibs-6/art-275.html
+- res-cgibs-6/art-279.html
+- res-cgibs-6/art-285.html
+- res-cgibs-6/art-286.html
+- res-cgibs-6/art-287.html
+- res-cgibs-6/art-288.html
+- res-cgibs-6/art-289.html
+- res-cgibs-6/art-290.html
+- res-cgibs-6/art-291.html
+- res-cgibs-6/art-295.html
+- res-cgibs-6/art-297.html
+- res-cgibs-6/art-299.html
+- res-cgibs-6/art-303.html
+- res-cgibs-6/art-309.html
+- res-cgibs-6/art-310.html
+- res-cgibs-6/art-312.html
+- res-cgibs-6/art-314.html
+- res-cgibs-6/art-315.html
+- res-cgibs-6/art-316.html
+- res-cgibs-6/art-319.html
+- res-cgibs-6/art-320.html
+- res-cgibs-6/art-323.html
+- res-cgibs-6/art-324.html
+- res-cgibs-6/art-325.html
+- res-cgibs-6/art-329.html
+- res-cgibs-6/art-330.html
+- res-cgibs-6/art-334.html
+- res-cgibs-6/art-351.html
+- res-cgibs-6/art-355.html
+- res-cgibs-6/art-360.html
+- res-cgibs-6/art-363.html
+- res-cgibs-6/art-373.html
+- res-cgibs-6/art-375.html
+- res-cgibs-6/art-380.html
+- res-cgibs-6/art-382.html
+- res-cgibs-6/art-391.html
+- res-cgibs-6/art-393.html
+- res-cgibs-6/art-435.html
+- res-cgibs-6/art-438.html
+- res-cgibs-6/art-514.html
+- res-cgibs-6/art-515.html
+- res-cgibs-6/art-517.html
+- res-cgibs-6/art-518.html
+- res-cgibs-6/art-525.html
+- res-cgibs-6/art-526.html
+- res-cgibs-6/art-528.html
+- res-cgibs-6/art-529.html
+- res-cgibs-6/art-535.html
+- res-cgibs-6/art-555.html
+- res-cgibs-6/art-562.html
+- decreto13194/parte-7.html
+- decreto13194/parte-8.html
+- decreto13194/parte-9.html
+- decreto13194/parte-10.html
+- decreto13194/parte-11.html
+- decreto13194/parte-12.html
+- decreto13194/parte-13.html
+- decreto13194/parte-14.html
+- decreto13194/parte-15.html
+- decreto13194/index.html
 - decreto12955/art-5.html
 - decreto12955/art-6.html
 - decreto12955/art-11.html
