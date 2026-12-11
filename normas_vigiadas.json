@@ -110,5 +110,23 @@
   "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
   "confirmada": true,
   "avisada_em": "2026-12-09"
+ },
+ {
+  "id": "ato-conjunto-11",
+  "titulo": "Ato Conjunto RFB/CGIBS 11/2026",
+  "data": "2026-12-09",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-11"
+ },
+ {
+  "id": "ato-conjunto-1",
+  "titulo": "Ato Conjunto RFB/CGIBS 1/2025",
+  "data": "2025-12-22",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
+  "link_agregador": "https://www.legisweb.com.br/legislacao/?id=488401",
+  "confirmada": true,
+  "avisada_em": "2026-12-11"
  }
 ]
