@@ -128,5 +128,14 @@
   "link_agregador": "https://www.legisweb.com.br/legislacao/?id=488401",
   "confirmada": true,
   "avisada_em": "2026-12-11"
+ },
+ {
+  "id": "ato-tecnico-conjunto-14",
+  "titulo": "Ato Técnico Conjunto RFB/SUFIS/CGIBS/DE 14/2026 (NT 2025.002 v1.60, NT 2026.011 v1.00, NT 2026.010 v1.10)",
+  "data": "2026-12-03",
+  "link_oficial": "",
+  "link_agregador": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-07-reforma-tributaria-ato-tecnico-conjunto-rfb-sufis-cgibs-no-14-2026-aprovados-documentos-tecnicos-relativamente-aos-model",
+  "confirmada": false,
+  "avisada_em": "2026-12-12"
  }
 ]
