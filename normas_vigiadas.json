@@ -137,5 +137,14 @@
   "link_agregador": "https://documentacao.senior.com.br/exigenciaslegais/noticias/federal/2026/2026-12-07-reforma-tributaria-ato-tecnico-conjunto-rfb-sufis-cgibs-no-14-2026-aprovados-documentos-tecnicos-relativamente-aos-model",
   "confirmada": false,
   "avisada_em": "2026-12-12"
+ },
+ {
+  "id": "ato-conjunto-12",
+  "titulo": "Ato Conjunto RFB/CGIBS 12/2026",
+  "data": "2026-12-09",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-14"
  }
 ]
