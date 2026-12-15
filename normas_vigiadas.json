@@ -146,5 +146,14 @@
   "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
   "confirmada": true,
   "avisada_em": "2026-12-14"
+ },
+ {
+  "id": "ato-conjunto-13",
+  "titulo": "Ato Conjunto RFB/CGIBS 13/2026",
+  "data": "2026-12-14",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-15"
  }
 ]
