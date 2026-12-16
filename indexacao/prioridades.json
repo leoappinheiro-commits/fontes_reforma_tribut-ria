@@ -23,6 +23,10 @@
   "checagens_por_dia": 400,
   "indexnow_apos_dias": 7,
   "prefixos_urgentes": [
+    "ato-conjunto-13-2026/",
+    "ato-conjunto-12-2026/",
+    "ato-conjunto-14-2026/",
+    "ato-conjunto-15-2026/",
     "res-cgibs-23/",
     "decreto13194/"
   ],

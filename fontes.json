@@ -65,6 +65,126 @@
       "tipo": "planalto_blocos",
       "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/d13194.htm",
       "arquivo_manual": "fontes_manuais/decreto13194.htm"
+    },
+    {
+      "id": "ato-conjunto-1-2025",
+      "sigla": "Ato Conjunto RFB/CGIBS 1/2025",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 1, de 22 de dezembro de 2025 (obrigações acessórias para apuração do IBS e da CBS em 2026)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202609/09104120-ato-conjunto-rfb-cgibs-n-1-de-22-de-dezembro-de-2025.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-1-2025.pdf"
+    },
+    {
+      "id": "ato-conjunto-2-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 2/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 2, de 27 de maio de 2026 (manual de integração e Swagger da Plataforma Pública do split payment)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/03111600-ato-conjunto-rfb-e-cibs-2827-05-29-assinado.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-2-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-3-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 3/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 3, de 19 de junho de 2026 (documentação técnica da DeRE)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202606/22083423-ato-conjunto-nro-3-dere.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-3-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-4-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 4/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 4, de 30 de julho de 2026 (início da emissão obrigatória de documentos fiscais eletrônicos (art. 112 dos regulamentos))",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202607/31091735-20260730-16h30-ato-conjunto-rfb-cgibs-na-c2-ba-4-260731-090909.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-4-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-5-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 5/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 5, de 12 de agosto de 2026 (Programa Nacional de Conformidade Tributária 2026)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/13065932-ato-conjunto-rfb-cgibs-n-c2-ba-5-2026-regulamenta-o-programa-nacional-de-conformidade-tributaria-docx-assinado.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-5-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-6-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 6/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 6, de 28 de agosto de 2026 (dispensas de inscrição no CNPJ e de emissão de documentos fiscais)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202608/28193542-ade-rfb-cgibs-n-6-28-8-2026-com-paragrafo-unico-assinado.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-6-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-7-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 7/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 7, de 11 de novembro de 2026 (altera o Ato Conjunto 4/2026 (início da emissão obrigatória))",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/13061456-ato-conjunto-7-rfb-cgibs-alteracao-ato-4.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-7-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-8-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 8/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 8, de 13 de novembro de 2026 (dispensa de CNPJ para produtor rural pessoa física e TAC não contribuintes)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202611/18223257-ato-conjunto-n-8-2026-dispensa-cnpj-pf-2028-e-tac-assinado-1.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-8-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-9-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 9/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 9, de 1º de dezembro de 2026 (Programa Nacional de Conformidade Tributária 2027)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/01174348-ato-conjunto-rfb-cgibs-9-01-12-docx.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-9-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-10-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 10/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 10, de 4 de dezembro de 2026 (adia o pagamento da CBS e do IBS na importação de remessas internacionais no RTS)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/08111234-ato-conjunto-rfb-cgibs-10-4-12-dou-261208-111217.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-10-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-11-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 11/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 11, de 9 de dezembro de 2026 (valor de mercado de imóvel (art. 375, § 2º, dos regulamentos))",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/11072133-ato-conjunto-rfb-cgibs-11-09-12-2026-dou-1.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-11-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-12-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 12/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 12, de 9 de dezembro de 2026 (emissão dos documentos fiscais eletrônicos dos arts. 113 e 114 dos regulamentos)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/14071000-ato-conjunto-rfb-cgibs-12-09-12-dou-958751507-0-1.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-12-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-13-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 13/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 13, de 14 de dezembro de 2026 (atualização monetária pelo IPCA dos valores dos regulamentos)",
+      "tipo": "pdf_artigos",
+      "url": "https://www.cgibs.gov.br/upload/arquivos/202612/15064906-ato-conjunto-rfb-cgibs-13.pdf",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-13-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-14-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 14/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 14, de 14 de dezembro de 2026 (fatores de redução e margens na importação de serviços financeiros)",
+      "tipo": "pdf_artigos",
+      "url": "",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-14-2026.pdf"
+    },
+    {
+      "id": "ato-conjunto-15-2026",
+      "sigla": "Ato Conjunto RFB/CGIBS 15/2026",
+      "titulo": "Ato Conjunto RFB/CGIBS nº 15, de 14 de dezembro de 2026 (regime transitório de recolhimento da CBS e do IBS de janeiro a outubro de 2027)",
+      "tipo": "pdf_artigos",
+      "url": "",
+      "arquivo_manual": "fontes_manuais/ato-conjunto-15-2026.pdf"
     }
   ]
 }
