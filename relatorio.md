@@ -2,8 +2,8 @@
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 0
 
-**138 de 2434 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
-Hoje: 0 reenviadas pela API, 228 reforçadas por IndexNow.
+**139 de 2434 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
+Hoje: 0 reenviadas pela API, 0 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 409 já lidas pelo Bing na redação atual.**
 
@@ -31,16 +31,15 @@ Hoje: 0 reenviadas pela API, 228 reforçadas por IndexNow.
 | ato-conjunto-9-2026 | 15 | 0 | 0 | 0% |
 | decreto12955 | 648 | 648 | 18 | 2% |
 | decreto13194 | 16 | 16 | 0 | 0% |
-| lc214 | 599 | 599 | 41 | 6% |
+| lc214 | 599 | 599 | 42 | 7% |
 | lc227 | 210 | 210 | 57 | 27% |
 | nota-tecnica | 9 | 9 | 4 | 44% |
 | res-cgibs-13 | 4 | 4 | 0 | 0% |
 | res-cgibs-23 | 13 | 13 | 0 | 0% |
 | res-cgibs-6 | 625 | 359 | 17 | 2% |
 
-## Prioritárias ainda não rastreadas (574 de 638)
+## Prioritárias ainda não rastreadas (573 de 638)
 
-- lc214/anexo-ix.html: envios API 2, último 2026-12-12T02:41:00Z, descoberta não
 - lc227/art-1.html: envios API 2, último 2026-12-12T02:41:00Z, descoberta não
 - lc227/art-3.html: envios API 2, último 2026-12-12T02:41:00Z, descoberta não
 - lc227/art-4.html: envios API 2, último 2026-12-12T02:41:00Z, descoberta não
@@ -120,4 +119,5 @@ Hoje: 0 reenviadas pela API, 228 reforçadas por IndexNow.
 - lc227/art-109.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
 - lc227/art-110.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
 - lc227/art-112.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
-- … e mais 494
+- lc227/art-115.html: envios API 1, último 2026-12-02T07:07:08Z, descoberta não
+- … e mais 493
