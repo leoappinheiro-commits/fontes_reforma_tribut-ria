@@ -155,5 +155,50 @@
   "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
   "confirmada": true,
   "avisada_em": "2026-12-15"
+ },
+ {
+  "id": "ato-conjunto-14",
+  "titulo": "Ato Conjunto RFB/CGIBS 14/2026",
+  "data": "2026-12-14",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/16081726-ato-conjunto-rfb-cgibs-14.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-18"
+ },
+ {
+  "id": "ato-conjunto-15",
+  "titulo": "Ato Conjunto RFB/CGIBS 15/2026",
+  "data": "2026-12-14",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/16081724-ato-conjunto-rfb-cgibs-15-14-12-dou.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-18"
+ },
+ {
+  "id": "ato-conjunto-16",
+  "titulo": "Ato Conjunto RFB/CGIBS 16/2026",
+  "data": "2026-12-15",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/17142120-ato-conjunto-rfb-cgibs-16-15-12-dou.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-18"
+ },
+ {
+  "id": "ato-conjunto-17",
+  "titulo": "Ato Conjunto RFB/CGIBS 17/2026",
+  "data": "2026-12-15",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/17142122-ato-conjunto-rfb-cgibs-17-15-12-dou.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-18"
+ },
+ {
+  "id": "ato-conjunto-18",
+  "titulo": "Ato Conjunto RFB/CGIBS 18/2026",
+  "data": "2026-12-15",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/17142125-ato-conjunto-rfb-cgibs-18-15-12-dou-1.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-18"
  }
 ]
