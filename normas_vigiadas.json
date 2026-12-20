@@ -200,5 +200,25 @@
   "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
   "confirmada": true,
   "avisada_em": "2026-12-18"
+ },
+ {
+  "id": "in-rfb-2353",
+  "titulo": "IN RFB 2.353/2026 (Dirbi: Anexo Único com CBS)",
+  "data": "2026-11-30",
+  "link_oficial": null,
+  "link_agregador": "https://www.legisweb.com.br/noticia/?id=35304",
+  "confirmada": false,
+  "avisada_em": "2026-12-20"
+ },
+ {
+  "id": "lc235",
+  "titulo": "Lei Complementar 235/2026",
+  "data": "2026-08-27",
+  "link_oficial": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp235.htm",
+  "link_agregador": "https://www.legjur.com/legislacao/htm/lec_00002352026",
+  "confirmada": true,
+  "avisada_em": "2026-12-20",
+  "ignorar": true,
+  "motivo": "Alteração já incorporada ao texto compilado da LC 214 (Planalto), que está no site."
  }
 ]
