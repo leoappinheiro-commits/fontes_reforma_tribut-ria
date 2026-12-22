@@ -220,5 +220,59 @@
   "avisada_em": "2026-12-20",
   "ignorar": true,
   "motivo": "Alteração já incorporada ao texto compilado da LC 214 (Planalto), que está no site."
+ },
+ {
+  "id": "ato-conjunto-19",
+  "titulo": "Ato Conjunto RFB/CGIBS 19/2026 (importação de bens materiais)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "ato-conjunto-20",
+  "titulo": "Ato Conjunto RFB/CGIBS 20/2026 (créditos em incorporação imobiliária)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "ato-conjunto-21",
+  "titulo": "Ato Conjunto RFB/CGIBS 21/2026 (recálculo em incorporação/parcelamento)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "ato-conjunto-22",
+  "titulo": "Ato Conjunto RFB/CGIBS 22/2026 (laudo TEA/deficiência, automóveis)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "ato-conjunto-23",
+  "titulo": "Ato Conjunto RFB/CGIBS 23/2026 (seguros)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "in-rfb-2355",
+  "titulo": "IN RFB 2.355/2026 (PUC: créditos PIS/Cofins x CBS)",
+  "data": "2026-12-11",
+  "link_oficial": "",
+  "link_agregador": "https://cesconbarrieu.com.br/receita-federal-regulamenta-o-pedido-de-utilizacao-de-creditos-de-pis-e-cofins-para-compensacao-com-a-cbs/",
+  "confirmada": false,
+  "avisada_em": "2026-12-22"
  }
 ]
