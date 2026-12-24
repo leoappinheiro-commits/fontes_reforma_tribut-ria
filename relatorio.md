@@ -1,15 +1,15 @@
-# Indexação no Bing: 2026-12-23
+# Indexação no Bing: 2026-12-24
 
 Site: https://leoappinheiro-commits.github.io/fontes_reforma_tribut-ria/  ·  cota diária do Bing: 100
 
 **142 de 2434 páginas já rastreadas pelo Bing** (1859 já checadas pelo robô).
-Hoje: 100 reenviadas pela API, 409 reforçadas por IndexNow.
+Hoje: 100 reenviadas pela API, 0 reforçadas por IndexNow.
 
 **URGENTES (normas novas e artigos alterados): 0 de 409 já lidas pelo Bing na redação atual.**
 
 ## Avisos
 
-- Bing limitou as consultas após 16 URLs (ThrottleHost); o placar pode estar atrasado.
+- Bing limitou as consultas após 10 URLs (ThrottleHost); o placar pode estar atrasado.
 
 ## Por norma
 
@@ -124,103 +124,103 @@ Hoje: 100 reenviadas pela API, 409 reforçadas por IndexNow.
 
 ## Reenviadas hoje pela API
 
-- ato-conjunto-12-2026/art-90.html
-- ato-conjunto-12-2026/art-91.html
-- ato-conjunto-12-2026/art-92.html
-- ato-conjunto-12-2026/art-93.html
-- ato-conjunto-12-2026/art-94.html
-- ato-conjunto-12-2026/art-95.html
-- ato-conjunto-12-2026/art-96.html
-- ato-conjunto-12-2026/art-97.html
-- ato-conjunto-12-2026/art-98.html
-- ato-conjunto-12-2026/art-99.html
-- ato-conjunto-12-2026/art-100.html
-- ato-conjunto-12-2026/art-101.html
-- ato-conjunto-12-2026/art-102.html
-- ato-conjunto-12-2026/art-103.html
-- ato-conjunto-12-2026/art-104.html
-- ato-conjunto-12-2026/art-105.html
-- ato-conjunto-12-2026/art-106.html
-- ato-conjunto-12-2026/art-107.html
-- ato-conjunto-12-2026/art-108.html
-- ato-conjunto-12-2026/art-109.html
-- ato-conjunto-12-2026/art-110.html
-- ato-conjunto-12-2026/art-111.html
-- ato-conjunto-12-2026/art-112.html
-- ato-conjunto-12-2026/art-113.html
-- ato-conjunto-12-2026/art-114.html
-- ato-conjunto-12-2026/art-115.html
-- ato-conjunto-12-2026/art-116.html
-- ato-conjunto-12-2026/art-117.html
-- ato-conjunto-12-2026/art-118.html
-- ato-conjunto-12-2026/art-119.html
-- ato-conjunto-12-2026/art-120.html
-- ato-conjunto-12-2026/art-121.html
-- ato-conjunto-12-2026/art-122.html
-- ato-conjunto-12-2026/art-123.html
-- ato-conjunto-12-2026/art-124.html
-- ato-conjunto-12-2026/art-125.html
-- ato-conjunto-12-2026/art-126.html
-- ato-conjunto-12-2026/art-127.html
-- ato-conjunto-12-2026/art-128.html
-- ato-conjunto-12-2026/art-129.html
-- ato-conjunto-12-2026/art-130.html
-- ato-conjunto-12-2026/art-131.html
-- ato-conjunto-12-2026/art-132.html
-- ato-conjunto-12-2026/art-133.html
-- ato-conjunto-12-2026/art-134.html
-- ato-conjunto-12-2026/art-135.html
-- ato-conjunto-12-2026/art-136.html
-- ato-conjunto-12-2026/art-137.html
-- ato-conjunto-12-2026/art-138.html
-- ato-conjunto-12-2026/art-139.html
-- ato-conjunto-12-2026/art-140.html
-- ato-conjunto-12-2026/art-141.html
-- ato-conjunto-12-2026/art-142.html
-- ato-conjunto-12-2026/art-143.html
-- ato-conjunto-12-2026/art-144.html
-- ato-conjunto-12-2026/art-145.html
-- ato-conjunto-12-2026/art-146.html
-- ato-conjunto-12-2026/art-147.html
-- ato-conjunto-12-2026/art-148.html
-- ato-conjunto-12-2026/art-149.html
-- ato-conjunto-12-2026/art-150.html
-- ato-conjunto-12-2026/art-151.html
-- ato-conjunto-12-2026/art-152.html
-- ato-conjunto-12-2026/art-153.html
-- ato-conjunto-12-2026/art-154.html
-- ato-conjunto-12-2026/art-155.html
-- ato-conjunto-12-2026/art-156.html
-- ato-conjunto-12-2026/art-157.html
-- ato-conjunto-12-2026/art-158.html
-- ato-conjunto-12-2026/art-159.html
-- ato-conjunto-12-2026/art-160.html
-- ato-conjunto-12-2026/art-161.html
-- ato-conjunto-12-2026/art-162.html
-- ato-conjunto-12-2026/art-163.html
-- ato-conjunto-12-2026/art-164.html
-- ato-conjunto-12-2026/art-165.html
-- ato-conjunto-12-2026/art-166.html
-- ato-conjunto-12-2026/art-167.html
-- ato-conjunto-12-2026/art-168.html
-- ato-conjunto-12-2026/art-169.html
-- ato-conjunto-12-2026/art-170.html
-- ato-conjunto-12-2026/art-171.html
-- ato-conjunto-12-2026/art-172.html
-- ato-conjunto-12-2026/art-173.html
-- ato-conjunto-12-2026/art-174.html
-- ato-conjunto-12-2026/art-175.html
-- ato-conjunto-12-2026/art-176.html
-- ato-conjunto-12-2026/art-177.html
-- ato-conjunto-12-2026/art-178.html
-- ato-conjunto-12-2026/art-179.html
-- ato-conjunto-12-2026/art-180.html
-- ato-conjunto-12-2026/art-181.html
-- ato-conjunto-12-2026/art-182.html
-- ato-conjunto-12-2026/art-183.html
-- ato-conjunto-12-2026/art-184.html
-- ato-conjunto-12-2026/art-185.html
-- ato-conjunto-12-2026/art-186.html
-- ato-conjunto-12-2026/art-187.html
-- ato-conjunto-12-2026/art-188.html
-- ato-conjunto-12-2026/art-189.html
+- ato-conjunto-12-2026/art-190.html
+- ato-conjunto-12-2026/art-191.html
+- ato-conjunto-12-2026/art-192.html
+- ato-conjunto-12-2026/art-193.html
+- ato-conjunto-12-2026/art-194.html
+- ato-conjunto-12-2026/art-195.html
+- ato-conjunto-12-2026/art-196.html
+- ato-conjunto-12-2026/art-197.html
+- ato-conjunto-12-2026/art-198.html
+- decreto12955/art-238.html
+- decreto12955/art-266.html
+- decreto12955/art-269.html
+- decreto12955/art-270.html
+- decreto12955/art-271.html
+- decreto12955/art-274.html
+- decreto12955/art-275.html
+- decreto12955/art-279.html
+- decreto12955/art-285.html
+- decreto12955/art-286.html
+- decreto12955/art-287.html
+- decreto12955/art-288.html
+- decreto12955/art-289.html
+- decreto12955/art-290.html
+- decreto12955/art-291.html
+- decreto12955/art-295.html
+- decreto12955/art-297.html
+- decreto12955/art-299.html
+- decreto12955/art-303.html
+- decreto12955/art-309.html
+- decreto12955/art-310.html
+- decreto12955/art-312.html
+- decreto12955/art-312-a.html
+- decreto12955/art-312-b.html
+- decreto12955/art-314.html
+- decreto12955/art-315.html
+- decreto12955/art-315-a.html
+- decreto12955/art-315-b.html
+- decreto12955/art-315-c.html
+- decreto12955/art-315-d.html
+- decreto12955/art-316.html
+- decreto12955/art-319.html
+- decreto12955/art-320.html
+- decreto12955/art-323.html
+- decreto12955/art-324.html
+- decreto12955/art-325.html
+- decreto12955/art-327-a.html
+- decreto12955/art-327-b.html
+- decreto12955/art-327-c.html
+- decreto12955/art-327-d.html
+- decreto12955/art-329.html
+- decreto12955/art-330.html
+- decreto12955/art-334.html
+- decreto12955/art-351.html
+- decreto12955/art-355.html
+- decreto12955/art-360.html
+- decreto12955/art-363.html
+- decreto12955/art-373.html
+- decreto12955/art-375.html
+- decreto12955/art-375-a.html
+- decreto12955/art-380.html
+- decreto12955/art-382.html
+- decreto12955/art-391.html
+- decreto12955/art-393.html
+- decreto12955/art-435.html
+- decreto12955/art-438.html
+- decreto12955/art-518.html
+- decreto12955/art-519.html
+- decreto12955/art-523.html
+- decreto12955/art-528.html
+- decreto12955/art-536.html
+- decreto12955/art-606.html
+- res-cgibs-23/parte-1.html
+- res-cgibs-23/parte-2.html
+- res-cgibs-23/parte-3.html
+- res-cgibs-23/parte-4.html
+- res-cgibs-23/parte-5.html
+- res-cgibs-23/parte-6.html
+- res-cgibs-23/parte-7.html
+- res-cgibs-23/parte-8.html
+- res-cgibs-23/parte-9.html
+- res-cgibs-23/parte-10.html
+- ato-conjunto-12-2026/art-199.html
+- ato-conjunto-12-2026/art-200.html
+- ato-conjunto-12-2026/art-201.html
+- ato-conjunto-12-2026/art-202.html
+- ato-conjunto-12-2026/art-203.html
+- ato-conjunto-12-2026/art-204.html
+- ato-conjunto-12-2026/art-205.html
+- ato-conjunto-12-2026/art-206.html
+- ato-conjunto-12-2026/art-207.html
+- ato-conjunto-12-2026/art-208.html
+- ato-conjunto-12-2026/index.html
+- ato-conjunto-13-2026/preambulo.html
+- ato-conjunto-13-2026/art-1.html
+- ato-conjunto-13-2026/art-2.html
+- ato-conjunto-13-2026/art-3.html
+- ato-conjunto-13-2026/art-4.html
+- ato-conjunto-13-2026/art-5.html
+- ato-conjunto-13-2026/index.html
+- ato-conjunto-15-2026/preambulo.html
