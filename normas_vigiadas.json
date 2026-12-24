@@ -274,5 +274,41 @@
   "link_agregador": "https://cesconbarrieu.com.br/receita-federal-regulamenta-o-pedido-de-utilizacao-de-creditos-de-pis-e-cofins-para-compensacao-com-a-cbs/",
   "confirmada": false,
   "avisada_em": "2026-12-22"
+ },
+ {
+  "id": "ato-conjunto-24",
+  "titulo": "Ato Conjunto RFB/CGIBS 24/2026 (exportação)",
+  "data": "2026-12-22",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/23212108-cgibs-24-2212-assinado-261223-211848.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-24"
+ },
+ {
+  "id": "ato-conjunto-25",
+  "titulo": "Ato Conjunto RFB/CGIBS 25/2026 (valor de mercado de imóveis)",
+  "data": "2026-12-22",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/23212139-minuta-ato-conjunto-rfb-cgibs-25-assinado-261223-211904.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-24"
+ },
+ {
+  "id": "ato-conjunto-26",
+  "titulo": "Ato Conjunto RFB/CGIBS 26/2026 (petroquímica)",
+  "data": "2026-12-22",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/23212129-minuta-ato-conjunto-rfb-cgibs-26-2212-pdf-261223-212037.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-24"
+ },
+ {
+  "id": "ato-conjunto-27",
+  "titulo": "Ato Conjunto RFB/CGIBS 27/2026 (altera Ato 4)",
+  "data": "2026-12-22",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/23212123-ato-conjunto-rfb-cgibs-27pdf-261223-212048.pdf",
+  "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
+  "confirmada": true,
+  "avisada_em": "2026-12-24"
  }
 ]
