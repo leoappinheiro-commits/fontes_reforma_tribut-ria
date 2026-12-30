@@ -310,5 +310,23 @@
   "link_agregador": "https://www.cgibs.gov.br/atos-conjuntos",
   "confirmada": true,
   "avisada_em": "2026-12-24"
+ },
+ {
+  "id": "ato-conjunto-28",
+  "titulo": "Ato Conjunto RFB/CGIBS 28/2026",
+  "data": "2026-12-29",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/29230731-ato-conjunto-rfb-cgibs-28-29-12-dou.pdf",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-30"
+ },
+ {
+  "id": "ato-conjunto-29",
+  "titulo": "Ato Conjunto RFB/CGIBS 29/2026",
+  "data": "2026-12-29",
+  "link_oficial": "https://www.cgibs.gov.br/upload/arquivos/202612/29230730-ato-conjunto-rfb-cgibs-29-29-12-dou.pdf",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2026-12-30"
  }
 ]
