@@ -328,5 +328,14 @@
   "link_agregador": "",
   "confirmada": true,
   "avisada_em": "2026-12-30"
+ },
+ {
+  "id": "lc242",
+  "titulo": "Lei Complementar 242/2026 (PDP/SUS, cultura, transporte aéreo, resíduos sólidos, Copa Feminina; altera LC 214)",
+  "data": "2026-12-18",
+  "link_oficial": "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp242.htm",
+  "link_agregador": "https://portaldalegislacao.presidencia.gov.br/pages/leis-complementares.html",
+  "confirmada": true,
+  "avisada_em": "2026-12-31"
  }
 ]
