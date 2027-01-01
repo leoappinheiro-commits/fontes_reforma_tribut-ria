@@ -337,5 +337,50 @@
   "link_agregador": "https://portaldalegislacao.presidencia.gov.br/pages/leis-complementares.html",
   "confirmada": true,
   "avisada_em": "2026-12-31"
+ },
+ {
+  "id": "ato-conjunto-30",
+  "titulo": "Ato Conjunto RFB/CGIBS 30/2026 (efeitos da decisão do STF nas ADIs 8.053 e 8.071)",
+  "data": "2026-12-30",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2027-01-01"
+ },
+ {
+  "id": "ato-conjunto-31",
+  "titulo": "Ato Conjunto RFB/CGIBS 31/2026 (combustíveis a 20 °C)",
+  "data": "2026-12-30",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2027-01-01"
+ },
+ {
+  "id": "ato-conjunto-32",
+  "titulo": "Ato Conjunto RFB/CGIBS 32/2026 (OEA importação)",
+  "data": "2026-12-30",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2027-01-01"
+ },
+ {
+  "id": "ato-conjunto-33",
+  "titulo": "Ato Conjunto RFB/CGIBS 33/2026 (remessas internacionais)",
+  "data": "2026-12-30",
+  "link_oficial": "https://www.cgibs.gov.br/atos-conjuntos",
+  "link_agregador": "",
+  "confirmada": true,
+  "avisada_em": "2027-01-01"
+ },
+ {
+  "id": "portarias-conjuntas-mf-cgibs-16-17",
+  "titulo": "Portarias Conjuntas MF/CGIBS 16 e 17/2026 (créditos presumidos)",
+  "data": "",
+  "link_oficial": "",
+  "link_agregador": "https://www.reformatributaria.com/iva/atos-conjuntos-cbs-ibs-dezembro-2026/",
+  "confirmada": false,
+  "avisada_em": "2027-01-01"
  }
 ]
